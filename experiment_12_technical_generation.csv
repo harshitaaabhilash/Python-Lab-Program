@@ -1,6 +1,0 @@
-Task_ID,Topic,Audience,Task_Description,Requirements
-TASK_01,CSV Data Analysis,Data Analysts,Calculate the average of a specified numeric column from a CSV file.,"Handle missing columns, non-numeric values, and empty datasets gracefully."
-TASK_02,Temperature Conversion,Beginner Python Developers,Convert temperature values from Celsius to Fahrenheit.,Validate numeric input and round the result to two decimal places.
-TASK_03,Password Validation,Security Engineers,Verify password strength against standard complexity rules.,"Check minimum length of 8, uppercase, lowercase, digit, and special character."
-TASK_04,List Statistics,Computer Science Students,Compute basic summary statistics for a list of numbers.,"Return minimum, maximum, and range while raising an error on empty lists."
-TASK_05,Text Analysis,NLP Beginners,Count total words and unique words in a given text string.,Strip punctuation and normalize text to lowercase before counting.
